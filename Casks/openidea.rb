@@ -1,9 +1,9 @@
 cask "openidea" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.53"
-  sha256 arm:   "c40e72607a2aa720375a245547f3a81085c097bf23eecb8d97cf90d0f9ab341a",
-         intel: "4aa5dbbfe0811ed2bde4784304abdbe186c8326f347f05e9bba4902ad8cc56c7"
+  version "0.1.54"
+  sha256 arm:   "730f76f54ca49e7f4789ee719972f0ca0cc63582dab1281882c720d8a0889c0c",
+         intel: "a3375876fec4fb194e5259fe8b494a5a25b6d2f19dc2d9fe321078b2f93ea802"
 
   url "https://github.com/l0ng-ai/openidea/releases/download/v#{version}/OpenIDEA_#{version}_#{arch}.dmg"
   name "OpenIDEA"
