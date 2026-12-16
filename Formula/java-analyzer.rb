@@ -1,7 +1,7 @@
 class JavaAnalyzer < Formula
   desc "Java language server written in Rust"
   homepage "https://github.com/l0ng-ai/java-analyzer"
-  license any_of: ["MIT", "Apache-2.0"]
+  license "MIT"
 
   livecheck do
     url :homepage
@@ -10,23 +10,23 @@ class JavaAnalyzer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.27/java-analyzer-macos-aarch64.gz"
-      sha256 "50cbe0c4982af4c05f434927e1ac3eb5c82dbd5ba3331b4ca82a06e721d1dbe7"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.28/java-analyzer-macos-aarch64.gz"
+      sha256 "40f04103abfd65b7c2959332c5e735dcacea91487359b62bee4fce2560744709"
     end
     on_intel do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.27/java-analyzer-macos-x86_64.gz"
-      sha256 "f281204ba2e68788625ac38fcea0dd79b2922df9a16398cd9cc8923ac0c58fe8"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.28/java-analyzer-macos-x86_64.gz"
+      sha256 "315048375b979aacfe0208eccd4ec9491a857a9d3c495eec7bbdb8d1fdb1bcf4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.27/java-analyzer-linux-aarch64.gz"
-      sha256 "83c2eefce12d306a85d073fa129675f5a11491f5e7f13857f6b17bbdd3c6cff6"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.28/java-analyzer-linux-aarch64.gz"
+      sha256 "e052d246878c9ebf1e1f2f0c27510ca621546c1d7ea8eb6015b73b8dd16543bc"
     end
     on_intel do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.27/java-analyzer-linux-x86_64.gz"
-      sha256 "0148f3be17b792683a3982b8a7f1f22b98b7dcafd73f25d0b661a9d7b807fe75"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.28/java-analyzer-linux-x86_64.gz"
+      sha256 "a455b720876ffea27bd11ef529920af0c17a893559011b2b176b3acca790bd57"
     end
   end
 
