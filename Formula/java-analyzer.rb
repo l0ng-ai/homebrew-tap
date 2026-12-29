@@ -10,23 +10,23 @@ class JavaAnalyzer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.38/java-analyzer-macos-aarch64.gz"
-      sha256 "425002d7a464feb36efd6050fe335369d8b4bee5044754527927022c2034748b"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.39/java-analyzer-macos-aarch64.gz"
+      sha256 "bf1faec024baff32eb371c8bd1036a674bf7b7c4f62f2a20b959d1264e1f2d20"
     end
     on_intel do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.38/java-analyzer-macos-x86_64.gz"
-      sha256 "ea5df4d282b80a6bc3be6c43ef6dd86111b6d310c0ba65258b87e5fca2f5460b"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.39/java-analyzer-macos-x86_64.gz"
+      sha256 "ef2743c0a8e55d9afa5cef01c1d13099dc865b8dfba479a07bccf00d6671d429"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.38/java-analyzer-linux-aarch64.gz"
-      sha256 "5b9a8eb8c8ad63fb079ba300c514123fc9cc0c3da03bdee78814e7d2117e4933"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.39/java-analyzer-linux-aarch64.gz"
+      sha256 "94758ae50246cb15d1ebd77a4ce907ce598dac1909cee422a8a76b2aaf5e77d2"
     end
     on_intel do
-      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.38/java-analyzer-linux-x86_64.gz"
-      sha256 "41fdf56af68e7f4f4585efb9ff5e6d903fd4200a7e95a6148adc8727d46ba807"
+      url "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.39/java-analyzer-linux-x86_64.gz"
+      sha256 "6f42a208b70a938db36ee6bab2d6d3982c49f2616bd87019a8552040e69464a6"
     end
   end
 
